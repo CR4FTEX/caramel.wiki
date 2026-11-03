@@ -5,16 +5,10 @@ Rough ideas that have crossed the owner's mind for Caramel. **None of these is p
 *This page is being written by the owner.*
 
 ## Quick Pitches
-
-Short, specific ideas.
-
-<!-- Owner: add the Quick Pitches below. -->
+* [WIP]
 
 ## Broad Ideas
-
-Bigger directions that would need to be broken down into several ideas first.
-
-<!-- Owner: add the Broad Ideas below. -->
+* [WIP]
 
 ---
 
