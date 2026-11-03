@@ -26,7 +26,7 @@ Minecraft 26.x ships unobfuscated, so the code uses Mojang's official names and 
 
 ## How the changes are tested
 
-Every idea comes with automated game tests: a Minecraft test server with no window loads Caramel's data and checks it, running in every `./gradlew build` and in CI. The tests read their expected values from the base game's own data pack, never from Caramel's output, and cover every grid placement, the recipes' groups and unlocks, fuel, compost, trades, drops, models and the Chisel's behaviour on every block. Each idea is also checked by deliberately breaking it and confirming the build fails. There are 111 Caramel game tests at the moment.
+Every idea comes with automated game tests: a Minecraft test server with no window loads Caramel's data and checks it, running in every `./gradlew build` and in CI. The tests read their expected values from the base game's own data pack, never from Caramel's output, and cover every grid placement, the recipes' groups and unlocks, fuel, compost, trades, drops, models and the Chisel's behaviour on every block. Each idea is also checked by deliberately breaking it and confirming the build fails. There are 110 Caramel game tests at the moment (the build reports 111, counting vanilla's always-pass test).
 
 ## Continuous integration
 
