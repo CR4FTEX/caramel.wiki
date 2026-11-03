@@ -30,7 +30,7 @@ Every idea comes with automated game tests: a Minecraft test server with no wind
 
 ## Continuous integration
 
-`.github/workflows/build.yml` runs `./gradlew build` on every pull request and every push to `main` (it skips Markdown-only changes), and keeps the jars for 14 days as the `caramel-jar` artifact.
+`.github/workflows/build.yml` runs `./gradlew build` on every pull request and every push to `main` (a push that only changes Markdown is skipped), then checks that the committed files in `src/main/generated/` match what the datagen providers produce, and keeps the jars for 14 days as the `caramel-jar` artifact.
 
 ## The knowledge vault
 
