@@ -10,7 +10,6 @@ These are ideas that are came up on the spot without much development behind the
 * **Updated Armor Textures and Gear Sprites Sets**
 * **Fruit Trees**; More Fruits, Fruit Seed and Fruit Trees. Apples & Apple Trees, Bananas & Banana Plants and Peaches & Peach Trees.
 * **Scoped Crossbow**
-* **Expanded World Altitude**; further increase the World's vertical limits beyond Vanilla's 320/256 and -64.
 * **Bear**
 * **Capybara**
 * **Jellyfish**
@@ -23,7 +22,8 @@ These are ideas that has some development behind the scenes, and have a greater 
 * **Back Slot**; An additional Equipment Slot for the Player, allowing Equipping any compatible Item on the back. This allows said Player to have both a Chestplate and an Elytra, Bundle or Quiver Equipped at a time.
 * **Steel**; A new Alloy from Iron and Coal. This will give a beginner-friendly Alloy for Players who want to Upgrade their Iron Armor/Gear.
 * **Firefly**; Originally [scrapped](https://minecraft.wiki/w/Mentioned_features#Firefly_mob) to be brought back and repurposed.
-
+* **Thick Mud**; A Port of the [Mud](https://minecraft.wiki/w/Mud) from [Minecraft Earth](https://minecraft.wiki/w/Minecraft_Earth), now renamed to Thick Mud.
+* **Connected/Stacked Dimensions and World Out-of-Bounds Improvements**; Inspired by [Immersive Portals](https://qouteall.fun/immptl/).
 ---
 
 Have an idea of your own? Open an [Idea / feature issue](https://github.com/CR4FTEX/caramel/issues). It is only a suggestion until the owner takes it on. See [Contributing](Contributing).
